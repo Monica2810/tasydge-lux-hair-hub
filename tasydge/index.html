@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TASYDGE LUX HAIR HUB</title>
+
+  <!-- ═══ GOOGLE FONTS — don't change unless you want different fonts ═══ -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600;900&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- ═══ YOUR STYLESHEET ═══ -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════
+     NAVIGATION BAR
+     To add a new page link: copy one <li> and change the
+     href="#section-id" to match the id on your section.
+════════════════════════════════════════════════════════ -->
+<nav>
+  <div class="nav-logo">
+    <img src="WhatsApp%20Image%202026-03-30%20at%2022.20.02.jpeg" alt="Tasydge Lux salon logo" class="brand-logo">
+    <span>TASYDGE LUX</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Hair Gallery</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#booking">Book</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="nav-book" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Book Now</button>
+</nav>
+
+
+<!-- ══════════════════════════════════════════════════════
+     HERO SECTION
+     ★ EDIT: Change the tagline in the <p class="hero-sub"> below
+     ★ EDIT: Change hero button text inside .hero-cta
+════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-ornament"></div>
+
+  <p class="hero-tag">✦ Luxury Hair Experience ✦</p>
+
+  <h1 class="hero-title">
+    TASYDGE<br>
+    <span>LUX</span><br>
+    HAIR HUB
+  </h1>
+
+  <!-- ★ EDIT THIS TAGLINE: -->
+  <p class="hero-sub">Where every strand tells a story of elegance</p>
+
+  <div class="hero-divider"><span>✦</span></div>
+
+  <div class="hero-cta">
+    <a href="#booking" class="btn-primary">Book an Appointment</a>
+    <a href="#services" class="btn-outline">View Services</a>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     SERVICES SECTION
+     ★ EDIT: Change service names, descriptions and prices below
+     ★ ADD: Copy a whole <div class="service-card">...</div>
+             block to add a new service
+     ★ DELETE: Remove a whole service-card block to remove a service
+════════════════════════════════════════════════════════ -->
+<section id="services">
+  <p class="section-label">✦ What We Offer ✦</p>
+  <h2 class="section-title">Our Signature Services</h2>
+  <p class="section-sub">Expert wig care, styling, and custom wig solutions</p>
+  <div class="gold-line"></div>
+
+  <div class="services-grid">
+
+    <!-- SERVICE 1 -->
+    <div class="service-card">
+      <span class="service-icon">💆‍♀️</span>
+      <h3 class="service-name">Steam Podding of Wigs</h3>
+      <p class="service-desc">Deep steam treatment for wigs to restore moisture, softness, and shine while improving overall wig health.</p>
+      <div class="service-price">From K100</div>
+    </div>
+
+    <!-- SERVICE 2 -->
+    <div class="service-card">
+      <span class="service-icon">👸</span>
+      <h3 class="service-name">Making of Wigs</h3>
+      <p class="service-desc">Custom wig construction tailored to your preferred cap, texture, volume, and finish for a flawless look.</p>
+      <div class="service-price">From K350</div>
+    </div>
+
+    <!-- SERVICE 3 -->
+    <div class="service-card">
+      <span class="service-icon">✂️</span>
+      <h3 class="service-name">Cleaning and Styling</h3>
+      <p class="service-desc">Professional wig cleaning, detangling, and styling to keep your wigs fresh, neat, and ready to wear.</p>
+      <div class="service-price">From K100</div>
+    </div>
+
+    <!-- SERVICE 4 -->
+    <div class="service-card">
+      <span class="service-icon">🌟</span>
+      <h3 class="service-name">We Sell Wigs</h3>
+      <p class="service-desc">We stock quality wigs including premium Vietnamese hair. Pricing depends on the inches and type of hair you choose.</p>
+      <div class="service-price">Price on Request</div>
+    </div>
+
+    <!-- SERVICE 5 -->
+    <div class="service-card">
+      <span class="service-icon">🪮</span>
+      <h3 class="service-name">Lacing of Wigs</h3>
+      <p class="service-desc">Professional wig lacing service for clean, natural-looking installs.</p>
+      <div class="service-price">Coming Soon</div>
+    </div>
+
+    <!-- ★ TO ADD ANOTHER SERVICE: copy the block below and fill it in
+    <div class="service-card">
+      <span class="service-icon">🌸</span>
+      <h3 class="service-name">Service Name Here</h3>
+      <p class="service-desc">Description of the service goes here.</p>
+      <div class="service-price">From KXXX</div>
+    </div>
+    -->
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     HAIR GALLERY / VIETNAMESE HAIR PRODUCTS
+     ★ ADD YOUR PHOTOS:
+       Replace the placeholder divs below with real images like:
+       <img src="your-photo.jpg" alt="Raw Vietnamese Hair Bundle">
+       Put your photo files in the same folder as this index.html
+
+     ★ Each gallery item has a caption that slides up on hover.
+       Change the <h4> and <p> text to describe each photo.
+
+     ★ ADD MORE: Copy a whole <div class="gallery-item">...</div> block
+     ★ REMOVE: Delete a whole gallery-item block
+════════════════════════════════════════════════════════ -->
+<section id="gallery">
+  <p class="section-label">✦ Premium Vietnamese Hair ✦</p>
+  <h2 class="section-title">Our Hair Collection</h2>
+  <p class="section-sub">100% raw Vietnamese hair — price depends on the inches and type of hair you want</p>
+  <div class="gold-line"></div>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-item">
+      <img src="Screenshot_20260330-085326_Instagram.jpg" alt="Vietnamese wig unit display 1">
+      <div class="gallery-caption">
+        <h4>Vietnamese Wig Collection</h4>
+        <p>Available in different inches and textures</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="Screenshot_20260330-085333_Instagram.jpg" alt="Vietnamese wig unit display 2">
+      <div class="gallery-caption">
+        <h4>Luxury Wig Units</h4>
+        <p>Custom options available</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="Screenshot_20260330-085344_Instagram.jpg" alt="Vietnamese wig unit display 3">
+      <div class="gallery-caption">
+        <h4>Wig Styling Results</h4>
+        <p>Clean finish and natural look</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="Screenshot_20260330-085420_Instagram.jpg" alt="Vietnamese wig unit display 4">
+      <div class="gallery-caption">
+        <h4>Steam Podding Care</h4>
+        <p>Healthy shine and softness</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="Screenshot_20260330-085428_Instagram.jpg" alt="Vietnamese wig unit display 5">
+      <div class="gallery-caption">
+        <h4>Custom Wig Making</h4>
+        <p>Made to your preferred style</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="Screenshot_20260330-085430_Instagram.jpg" alt="Vietnamese wig unit display 6">
+      <div class="gallery-caption">
+        <h4>Cleaning and Styling</h4>
+        <p>Refreshed and ready to wear</p>
+      </div>
+    </div>
+
+    <div class="gallery-item">
+      <img src="Screenshot_20260330-085436_Instagram.jpg" alt="Vietnamese wig unit display 7">
+      <div class="gallery-caption">
+        <h4>Premium Vietnamese Hair</h4>
+        <p>Price varies by inches and hair type</p>
+      </div>
+    </div>
+
+    <!-- ★ ADD MORE PHOTOS: copy the block below -->
+    <!--
+    <div class="gallery-item">
+      <img src="your-image.jpg" alt="Description">
+      <div class="gallery-caption">
+        <h4>Product Name</h4>
+        <p>Details here</p>
+      </div>
+    </div>
+    -->
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     ABOUT SECTION
+     ★ EDIT: Change the story paragraph text
+     ★ EDIT: Change the stats (500+, 10+)
+     ★ ADD PHOTO: Inside .about-box-1, replace the emoji 💄
+       with <img src="your-salon-photo.jpg" alt="Salon">
+     ★ EDIT: Change the bullet points in .about-values
+════════════════════════════════════════════════════════ -->
+<section id="about">
+  <div class="about-inner">
+
+    <div class="about-visual">
+      <div class="about-box about-box-1">
+        <!-- ★ REPLACE emoji with your salon photo:
+             <img src="salon.jpg" alt="Inside the salon"> -->
+        💇🏻‍♀️
+      </div>
+      <div class="about-box about-box-2">
+        <div class="about-stat">100+</div>       <!-- ★ EDIT number -->
+        <div class="about-stat-label">Happy Clients</div>
+        <div style="height:1px;background:rgba(201,168,76,0.2);margin:1rem 0;"></div>
+        <div class="about-stat">2+</div>         <!-- ★ EDIT number -->
+        <div class="about-stat-label">Years of Excellence</div>
+      </div>
+    </div>
+
+    <div class="about-text">
+      <p class="section-label">✦ Our Story ✦</p>
+      <h2 class="section-title">Born from Passion,<br>Built on Excellence</h2>
+      <div class="gold-line"></div>
+
+      <!-- ★ EDIT THIS PARAGRAPH — tell your mom's story! -->
+      <p class="about-body">
+        Tasydge Lux Hair Hub was founded on a simple belief: every woman deserves to feel like royalty. We bring together artistry, premium Vietnamese hair products, and genuine care to deliver hair experiences that go beyond the ordinary.
+      </p>
+      <p class="about-body" style="margin-top:1rem;">
+        <!-- ★ EDIT THIS TOO -->
+        From your first visit, you'll feel the difference — a warm, luxurious atmosphere where your comfort and beauty are our only priority.We have hair that does the talking 
+      </p>
+
+      <div class="about-values">
+        <!-- ★ EDIT or ADD bullet points here -->
+        <div class="value-item"><div class="value-dot"></div><span class="value-text">Premium Vietnamese hair</span></div>
+        <div class="value-item"><div class="value-dot"></div><span class="value-text">Certified stylists</span></div>
+        <div class="value-item"><div class="value-dot"></div><span class="value-text">Steam pod treatments</span></div>
+        <div class="value-item"><div class="value-dot"></div><span class="value-text">Personalised service</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     BOOKING SECTION
+     Appointments go to WhatsApp or email — see script.js
+     to activate WhatsApp (it's 3 lines to uncomment).
+
+     ★ EDIT: Add/remove services from the <select> dropdown
+     ★ EDIT: Add/remove time slots from the time <select>
+════════════════════════════════════════════════════════ -->
+<section id="booking">
+  <p class="section-label">✦ Reserve Your Spot ✦</p>
+  <h2 class="section-title">Book an Appointment</h2>
+  <!-- ★ EDIT subtitle: -->
+  <p class="section-sub">Secure your slot — we'll confirm via WhatsApp within a few hours</p>
+  <div class="gold-line"></div>
+
+  <div class="booking-wrap">
+    <div id="booking-form">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" id="fname" placeholder="Your first name">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" id="lname" placeholder="Your last name">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone / WhatsApp</label>
+          <input type="tel" id="phone" placeholder="+260 ...">
+        </div>
+        <div class="form-group">
+          <label>Email (optional)</label>
+          <input type="email" id="email" placeholder="your@email.com">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Service</label>
+        <select id="service">
+          <option value="">Select a service...</option>
+          <option>Steam Podding of Wigs</option>
+          <option>Making of Wigs</option>
+          <option>Cleaning and Styling</option>
+          <option>We Sell Wigs</option>
+          <option>Lacing of Wigs (Coming Soon)</option>
+          <option>Vietnamese Hair Purchase</option>
+          <option>Other / Consultation</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Preferred Date</label>
+          <input type="date" id="date">
+        </div>
+        <div class="form-group">
+          <label>Preferred Time</label>
+          <select id="time">
+            <option value="">Select a time...</option>
+            <!-- ★ EDIT: add or remove time slots to match your hours -->
+            <option>08:00 AM</option>
+            <option>09:00 AM</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>12:00 PM</option>
+            <option>01:00 PM</option>
+            <option>02:00 PM</option>
+            <option>03:00 PM</option>
+            <option>04:00 PM</option>
+            <option>05:00 PM</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Additional Notes</label>
+        <textarea id="notes" placeholder="Any special requests, hair type details, or notes for your stylist..."></textarea>
+      </div>
+
+      <button type="button" class="btn-submit" onclick="submitBooking()">✦ Request Appointment ✦</button>
+
+      <!-- ★ UPDATE this WhatsApp number to your real number -->
+      <p class="whatsapp-note">
+        Prefer to book directly?
+        <a href="https://wa.me/260965134472" target="_blank">Message us on WhatsApp</a>
+      </p>
+
+    </div><!-- end #booking-form -->
+
+    <!-- Shown after successful submission -->
+    <div class="success-msg" id="booking-success">
+      ✦ Your appointment request has been received.<br>
+      We'll confirm via WhatsApp shortly. ✦
+    </div>
+
+  </div><!-- end .booking-wrap -->
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     CONTACT SECTION
+     ★ EDIT: Replace all the placeholder values below
+       - Address / location
+       - Phone / WhatsApp number
+       - Opening hours
+       - Instagram handle and link
+════════════════════════════════════════════════════════ -->
+<section id="contact">
+  <p class="section-label">✦ Get in Touch ✦</p>
+  <h2 class="section-title">Contact Us</h2>
+  <p class="section-sub">We'd love to hear from you</p>
+  <div class="gold-line"></div>
+
+  <div class="contact-inner">
+
+    <div class="contact-info">
+      <h3>Find Us</h3>
+
+      <div class="contact-item">
+        <span class="contact-icon">📍</span>
+        <div>
+          <div class="contact-detail-label">Location</div>
+          <!-- ★ EDIT your address: -->
+          <div class="contact-detail-value">Ndola, Zambia</div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-icon">📞</span>
+        <div>
+          <div class="contact-detail-label">Phone / WhatsApp</div>
+          <!-- ★ EDIT your number — also update the href: -->
+          <div class="contact-detail-value">
+            <a href="https://wa.me/260965134472" target="_blank">+260 965 134 472</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-icon">🕐</span>
+        <div>
+          <div class="contact-detail-label">Opening Hours</div>
+          <!-- ★ EDIT your hours: -->
+          <div class="contact-detail-value">
+            Mon – Sat: 8:00 AM – 6:00 PM<br>
+            
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-icon">📸</span>
+        <div>
+          <div class="contact-detail-label">Instagram</div>
+          <!-- ★ EDIT your Instagram handle and link: -->
+          <div class="contact-detail-value">
+            <a href="https://www.instagram.com/tasydge_lux_hair_hub?igsh=bTVucjZuZ3lmOWE3" target="_blank">
+              @tasydgeluxhairhub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-item">
+        <span class="contact-icon">💬</span>
+        <div>
+          <div class="contact-detail-label">WhatsApp</div>
+          <!-- ★ EDIT your WhatsApp number: -->
+          <div class="contact-detail-value">
+            <a href="https://wa.me/260965134472" target="_blank">Chat with us on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end .contact-info -->
+
+
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════
+     FOOTER
+     ★ EDIT: Update social links and handles
+     ★ EDIT: Update copyright year if needed
+════════════════════════════════════════════════════════ -->
+<footer>
+  <div class="footer-logo">
+    <img src="WhatsApp%20Image%202026-03-30%20at%2022.20.02.jpeg" alt="Tasydge Lux salon logo" class="footer-brand-logo">
+    <span>TASYDGE LUX HAIR HUB</span>
+  </div>
+  <p class="footer-tagline">Where every strand tells a story of elegance</p>
+
+  <!-- Social icons -->
+  <div class="footer-social">
+    <!-- ★ EDIT Instagram link: -->
+    <a href="https://instagram.com/tasydgeluxhairhub" target="_blank" title="Instagram">📸</a>
+    <!-- ★ EDIT WhatsApp link: -->
+    <a href="https://wa.me/260XXXXXXXXX" target="_blank" title="WhatsApp">💬</a>
+  </div>
+
+  <ul class="footer-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#booking">Book</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <p class="footer-copy">© 2025 Tasydge Lux Hair Hub · All Rights Reserved</p>
+</footer>
+
+
+<!-- ══════════════════════════════════════════════════════
+     POPUP MODAL — don't edit this, it's controlled by script.js
+════════════════════════════════════════════════════════ -->
+<div class="modal-overlay" id="modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <h2 id="modal-title">✦ Thank You</h2>
+    <p id="modal-body">Your message has been sent.</p>
+    <button class="btn-primary" onclick="closeModal()" style="width:100%;">Close</button>
+  </div>
+</div>
+
+
+<!-- ═══ YOUR JAVASCRIPT — always at the bottom ═══ -->
+<script src="script.js"></script>
+
+</body>
+</html>
